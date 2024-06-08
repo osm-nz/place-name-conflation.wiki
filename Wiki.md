@@ -1,1 +1,132 @@
-&shy;
+```jsonc
+{
+  //
+  // You can list any NZGB IDs in this file which should be
+  // ignored or overriden. The weekly conflation process
+  // reads this file automatically. For more info, see:
+  // https://osm.wiki/Import/New_Zealand_Place_Names
+  //
+  "allowInconsistentDiacritics": {
+    "2373": "",
+    "3199": "",
+    "3202": "",
+    "3204": "",
+    "4115": "",
+    "4234": "",
+    "4285": "",
+    "4682": "",
+    "5695": "",
+    "5721": "",
+    "10198": "",
+    "13870": "",
+    "13871": "",
+    "13953": "",
+    "14051": "",
+    "15809": "",
+    "21213": "",
+    "48162": "",
+    "48163": ""
+  },
+  "overrides": {
+    "7006;6879": "Whanganui",
+    "47427": "Whanganui East",
+    "15198": "Ahukawakawa",
+    "59543": "Simla Crescent", // misspelling in NZGB dataset
+    "5727": "Takaanini",
+    "3194": "Manukau", // remove " City Centre" suffix
+    "24112": { "qId": "Q6347824" }, // `valley` and `suburb` wikidata items are messed up
+    "54886": "Waitomokia",
+    "4903": "Queenstown Airport",
+    "10235": "Westland Tai Poutini National Park",
+    "21213": "Gate Pa",
+    "4322": "Mita Bay", // local knowledge
+    "16558": "Oneroa Beach", // local knowledge
+    "59478": "Mount Atkinson", // local knowledge
+    "22552": "Teal Bay", // local knowledge
+    "4515": "Mount Pātuki", // local knowledge
+    "2734": "Lake Te Koo Utu", // local knowledge?
+    "58335": "Ōketeupoko / The Basket of Heads", // local knowledge
+    "60037;54559;54558": "Māngere Mountain", // local knowledge
+    "32037": "Muriwai", // local knowledge
+    "60370;57128": "South Pacific Ocean",
+    "5318": "Scylla", // place ID refers to 2 nodes
+    "37953": "Rangiriri Paa", // double vowel instead of macron
+    "59573": "Waimarino National Park", // pending official name change
+
+    // names that are unwieldy or strangely formulated in the NZGB (e.g. "XXX Island Group")
+    "13591": "Antipodes Islands",
+    "21784": "Aotea / Great Barrier Island",
+    "3830": "Mount Taranaki", // offical name contains "or"
+    "59061;58996": "Motuhara / Motchu Hara / Forty-Fours",
+    "24673": "Karewakirunga Pā / Muriwai's Pā",
+
+    // allow english names
+    "58330": "Matuku-takotako / Sumner Beach",
+    "54552": "Matukutūruru / Wiri Mountain",
+    "54533": "Maungaūika / North Head",
+    "3602": "Motungarara Island (Cliff Rock)",
+    "4393": "Pakihi Island (Sandspit Island)",
+    "1978;5993": "Herekōpare Island / Te Marama",
+    "4147": "Okahu Island (Red Head Island)",
+
+    // some people don't want te reo names for these features...
+    "61439;16283": "Bay of Plenty", // https://osm.org/changeset/113581428
+    "57083;16281": "Bay of Islands",
+    "61329;26230": "Lake Taupō",
+    "61367;38866": "Rotoroa Island",
+    "61352;21787": "Great Mercury Island (Ahuahu)",
+    "54555;54554;30562": "Motutapu Island",
+    "60090;44154": "Tiritiri Matangi Island",
+    "54540": "Motuihe Island",
+    "58089;36494": "Ponui Island",
+    "58202;40102": "Slipper Island (Whakahau)",
+    "61369;48771": "Wiroa Island",
+    "61739;25664": "Kumara",
+    "61070;25982": "Lake Manapouri", // https://osm.org/changeset/148799371
+    "57795;26292": "Lake Wakatipu", // https://osm.org/changeset/148799371
+    "58832;39744": "Shallow Bay", // https://osm.org/changeset/148799371
+    "61074;26232": "Lake Te Anau", // https://osm.org/changeset/148799371
+
+    // the country itself and the mainland islands have the
+    // english name first, not sure why these 2 are inconsistent...
+    "54454;54453": "North Island / Te Ika-a-Māui",
+    "54452;54451": "South Island / Te Waipounamu",
+
+    "12549": { "name": "難以形容島" } // this part of the ross dependency now belongs to china
+  },
+  "ignore": {
+    "13381": "", // natural=spit + name=Spit (in Antarctica)
+    "1995": "", // "High Peak" duplicates aoraki/mount cook
+
+    "59553": "", // Redwood station mapped as two separate stations
+    "57195": "", // forest mapped as two separate relations (north & south)
+
+    "3059": "", // Mana Island, many duplicate here, confuse me
+    "47008": "", // the Waitākere Ranges are not really a moutain range
+
+    "3193": "", // City = Manukau City
+
+    "61543": "", // destroyed by the tarawera eruption 1886
+    "3294": "", // does not exist...
+
+    "61203": "", // "Western part of Tararua Range"
+
+    // these areas are bigger than australia...
+    "10351": "", // East Antarctic Ice Sheet
+    "10709": "", // West Antarctic Ice Sheet
+    "12707": "", // McMurdo Ice Shelf
+    "13287": "", // Ross Archipelago
+    "40632": "", // Southwest Pacific Basin
+    "40662": "", // Tasman Basin
+    "14275": "", // Tasman Basin
+    "40232": "", // Hikurangi Plateau
+    "60065": "", // Heretaunga Flat
+    "14195": "", // West Norfolk Ridge (TODO: add this one)
+
+    // boundary relation
+    "54478": "", // Westland Land District
+    "54480": "", // Otago Land District
+    "4071": "", // Northland
+  },
+}
+```
