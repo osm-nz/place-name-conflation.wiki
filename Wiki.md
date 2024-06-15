@@ -25,7 +25,7 @@
     "15809": "",
     "21213": "",
     "48162": "",
-    "48163": ""
+    "48163": "",
   },
   "overrides": {
     "7006;6879": "Whanganui",
@@ -47,6 +47,8 @@
     "2734": "Lake Te Koo Utu", // local knowledge?
     "58335": "Ōketeupoko / The Basket of Heads", // local knowledge
     "60037;54559;54558": "Māngere Mountain", // local knowledge
+    "4132": "Ōhinemutu", // local knowledge
+    "29072": "Mātaikōtare (Waiōhewa) Marae", // local knowledge
     "32037": "Muriwai", // local knowledge
     "60370;57128": "South Pacific Ocean",
     "5318": "Scylla", // place ID refers to 2 nodes
@@ -92,7 +94,7 @@
     "54454;54453": "North Island / Te Ika-a-Māui",
     "54452;54451": "South Island / Te Waipounamu",
 
-    "12549": { "name": "難以形容島" } // this part of the ross dependency now belongs to china
+    "12549": "難以形容島", // this part of the ross dependency now belongs to china
   },
   "ignore": {
     "13381": "", // natural=spit + name=Spit (in Antarctica)
