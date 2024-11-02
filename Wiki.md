@@ -17,6 +17,7 @@
     "4682": "",
     "5695": "",
     "5721": "",
+    "8219": "",
     "10198": "",
     "13870": "",
     "13871": "",
@@ -26,6 +27,7 @@
     "21213": "",
     "48162": "",
     "48163": "",
+    "61889": "",
   },
   "overrides": {
     "7006;6879": "Whanganui",
@@ -129,6 +131,20 @@
     "54478": "", // Westland Land District
     "54480": "", // Otago Land District
     "4071": "", // Northland
+
+    // within Forest Park
+    "10144": "", // Penn Creek Ecological Area
+    "10117": "", // Manakau Ecological Area
+    "10190": "", // Whenuakura Ecological Area
+    "10179": "", // Waihāhā Ecological Area
+    "10118": "", // Maramataha Ecological Area
+    "10139": "", // Otahu Ecological Area
+    "10105": "", // Kapowai Ecological Area
+    "10142": "", // Papakai Ecological Area
+    "10123": "", // Moehau Ecological Area
+    "10185": "", // Wairaki Forest Sanctuary
+    "10138": "", // Oroko Swamp Ecological Are (within national park)
+    "10061": "", // Aramoana Ecological Area (dupe of conservation area)
   },
 }
 ```
