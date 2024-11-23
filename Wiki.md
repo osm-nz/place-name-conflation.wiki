@@ -28,6 +28,22 @@
     "48162": "",
     "48163": "",
     "61889": "",
+
+    // pā – historic reserve
+    "7621": "",
+    "8172": "",
+    "8259": "",
+    "8319": "",
+    "8688": "",
+    "8823": "",
+    "8839": "",
+    "8946": "",
+    "9106": "",
+    "9240": "",
+    "9247": "",
+    "9310": "",
+    "9544": "",
+    "55448": "",
   },
   "overrides": {
     "7006;6879": "Whanganui",
@@ -56,6 +72,7 @@
     "5318": "Scylla", // place ID refers to 2 nodes
     "37953": "Rangiriri Paa", // double vowel instead of macron
     "59573": "Waimarino National Park", // pending official name change
+    "9482": "Tū-ngā-waka / Saint Johns Redoubt Historic Reserve", // add dual name
 
     // names that are unwieldy or strangely formulated in the NZGB (e.g. "XXX Island Group")
     "13591": "Antipodes Islands",
