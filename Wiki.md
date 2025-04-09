@@ -109,7 +109,7 @@
     "61699": "Wai Manawa / Le Roys Bush", // add dual name
     "7720": "Motukorea / Browns Island Regional Park", // add dual name
 
-    "8190": "Kaipupu Sanntuary", // privately operated DOC land
+    "8190": "Kaipupu Sanctuary", // privately operated DOC land
 
     // names that are unwieldy or strangely formulated in the NZGB (e.g. "XXX Island Group")
     "13591": "Antipodes Islands",
@@ -150,6 +150,7 @@
     "54454;54453": "North Island / Te Ika-a-Māui",
     "54452;54451": "South Island / Te Waipounamu",
 
+    "56588": "", // Southern Ocean gets no name tag apparently
     "12549": "難以形容島", // this part of the ross dependency now belongs to china
   },
   "ignore": {
@@ -181,6 +182,7 @@
     "40232": "", // Hikurangi Plateau
     "60065": "", // Heretaunga Flat
     "14195": "", // West Norfolk Ridge (TODO: add this one)
+    "9217": "", // Prospect, Woodhaugh, Botanical Gardens (weird merged park area)
 
     // boundary relation
     "54478": "", // Westland Land District
