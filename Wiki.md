@@ -35,6 +35,7 @@
 
     // pā – historic reserve
     "7621": "",
+    "7966": "",
     "8172": "",
     "8259": "",
     "8319": "",
@@ -50,12 +51,36 @@
     "9544": "",
     "9813": "",
     "55448": "",
+
+    // DOC and LINZ conflict
+    "9044": "",
+    "9771": "",
+    "10222": "",
+    "9070": "",
+    "9225": "",
+    "9225": "",
+    "9225": "",
+    "8973": "",
+    "9192": "",
+    "9751": "",
+    "9593": "",
+    "8325": "",
+    "9991": "",
+    "8915": "",
+    "61822": "",
+    "8629": "",
+    "8939": "", 
+    "9053": "", 
+    "10204": "", 
+    "8060": "", 
+    "8093": "",
   },
   "overrides": {
     "7006;6879": "Whanganui",
     "47427": "Whanganui East",
     "15198": "Ahukawakawa",
     "59543": "Simla Crescent", // misspelling in NZGB dataset
+    "192": "Arthur's Pass", // everyone uses the plural variant except the NZGB
     "5727": "Takaanini",
     "3194": "Manukau", // remove " City Centre" suffix
     "24112": { "qId": "Q6347824" }, // `valley` and `suburb` wikidata items are messed up
@@ -77,9 +102,14 @@
     "60370;57128": "South Pacific Ocean",
     "5318": "Scylla", // place ID refers to 2 nodes
     "37953": "Rangiriri Paa", // double vowel instead of macron
-    "59573": "Waimarino National Park", // pending official name change
+
     "9482": "Tū-ngā-waka / Saint Johns Redoubt Historic Reserve", // add dual name
     "7989": "Awaroa / Godley Head Farm Park Reserve", // add dual name
+    "19239": "Te Marotiri ō Takamiro / Cutter Rock", // add dual name
+    "61699": "Wai Manawa / Le Roys Bush", // add dual name
+    "7720": "Motukorea / Browns Island Regional Park", // add dual name
+
+    "8190": "Kaipupu Sanntuary", // privately operated DOC land
 
     // names that are unwieldy or strangely formulated in the NZGB (e.g. "XXX Island Group")
     "13591": "Antipodes Islands",
