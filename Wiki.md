@@ -69,10 +69,9 @@
     "8915": "",
     "61822": "",
     "8629": "",
-    "8939": "", 
-    "9053": "", 
-    "10204": "", 
-    "8060": "", 
+    "8939": "",
+    "10204": "",
+    "8060": "",
     "8093": "",
   },
   "overrides": {
@@ -91,6 +90,7 @@
     "4322": "Mita Bay", // local knowledge
     "16558": "Oneroa Beach", // local knowledge
     "59478": "Mount Atkinson", // local knowledge
+    "10031": "Whitireia Park", // local knowledge
     "22552": "Teal Bay", // local knowledge
     "4515": "Mount Pātuki", // local knowledge
     "2734": "Lake Te Koo Utu", // local knowledge?
@@ -98,6 +98,7 @@
     "60037;54559;54558": "Māngere Mountain", // local knowledge
     "4132": "Ōhinemutu", // local knowledge
     "29072": "Mātaikōtare (Waiōhewa) Marae", // local knowledge
+    "55130": "Waitākiri/Bottle Lake Forest Park", // local knowledge
     "32037": "Muriwai", // local knowledge
     "60370;57128": "South Pacific Ocean",
     "5318": "Scylla", // place ID refers to 2 nodes
@@ -108,6 +109,7 @@
     "19239": "Te Marotiri ō Takamiro / Cutter Rock", // add dual name
     "61699": "Wai Manawa / Le Roys Bush", // add dual name
     "7720": "Motukorea / Browns Island Regional Park", // add dual name
+    "60566": "Waitematā (Britomart)", // add dual name
 
     "8190": "Kaipupu Sanctuary", // privately operated DOC land
 
@@ -117,6 +119,7 @@
     "3830": "Mount Taranaki", // offical name contains "or"
     "59061;58996": "Motuhara / Motchu Hara / Forty-Fours",
     "24673": "Karewakirunga Pā / Muriwai's Pā",
+    "9053": "Ōtukaikino Wildlife Management Reserve",
 
     // allow english names
     "58330": "Matuku-takotako / Sumner Beach",
@@ -204,6 +207,9 @@
     "10061": "", // Aramoana Ecological Area (dupe of conservation area)
     "10182": "", // Waiomu Ecological Area
     "61848": "", // Oriuwaka Ecological Area
+    "9282": "", // Glenorchy Road Recreation Reserve 3 duplicates 
+    "7983": "", // Glenorchy Road Recreation Reserve 3 duplicates
+    "7683": "", // Glenorchy Road Recreation Reserve 3 duplicates
   },
 }
 ```
