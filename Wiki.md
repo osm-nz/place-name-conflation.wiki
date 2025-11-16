@@ -32,6 +32,9 @@
     "10181": "",
     "54798": "",
     "54952": "",
+    "8028": "", // Hākarimata Scenic Reserve
+    "9193": "", // Pōkākā Scenic Reserve
+    "4312": "", // Ōtira Gorge
 
     // pā – historic reserve
     "7621": "",
@@ -57,8 +60,6 @@
     "9771": "",
     "10222": "",
     "9070": "",
-    "9225": "",
-    "9225": "",
     "9225": "",
     "8973": "",
     "9192": "",
@@ -103,13 +104,13 @@
     "60370;57128": "South Pacific Ocean",
     "5318": "Scylla", // place ID refers to 2 nodes
     "37953": "Rangiriri Paa", // double vowel instead of macron
+    "8894": "Ōamaru Recreation Reserve", // local knowledge
 
     "9482": "Tū-ngā-waka / Saint Johns Redoubt Historic Reserve", // add dual name
     "7989": "Awaroa / Godley Head Farm Park Reserve", // add dual name
     "19239": "Te Marotiri ō Takamiro / Cutter Rock", // add dual name
     "61699": "Wai Manawa / Le Roys Bush", // add dual name
     "7720": "Motukorea / Browns Island Regional Park", // add dual name
-    "60566": "Waitematā (Britomart)", // add dual name
 
     "8190": "Kaipupu Sanctuary", // privately operated DOC land
 
