@@ -76,6 +76,7 @@
     "8093": "",
   },
   "overrides": {
+    "22059": "Oban",
     "7006;6879": "Whanganui",
     "47427": "Whanganui East",
     "15198": "Ahukawakawa",
@@ -105,6 +106,7 @@
     "5318": "Scylla", // place ID refers to 2 nodes
     "37953": "Rangiriri Paa", // double vowel instead of macron
     "8894": "Ōamaru Recreation Reserve", // local knowledge
+    "26144": "Lake Te Whariki Toetoe", // local knowledge
 
     "9482": "Tū-ngā-waka / Saint Johns Redoubt Historic Reserve", // add dual name
     "7989": "Awaroa / Godley Head Farm Park Reserve", // add dual name
@@ -174,6 +176,7 @@
 
     "61203": "", // "Western part of Tararua Range"
     "9985": "",  // Whangamarino wetland duplicate
+    "4671": "", // Pohue Survey District is misclassified
 
     // these areas are bigger than australia...
     "10351": "", // East Antarctic Ice Sheet
