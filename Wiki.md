@@ -215,6 +215,17 @@
     "9282": "", // Glenorchy Road Recreation Reserve 3 duplicates 
     "7983": "", // Glenorchy Road Recreation Reserve 3 duplicates
     "7683": "", // Glenorchy Road Recreation Reserve 3 duplicates
+
+    // Port Hills protected_areas which have been handed over to chch city
+    "7775": "", 
+    "7820": "", 
+    "8101": "", 
+    "8160": "", 
+    "8276": "", 
+    "8816": "", 
+    "9676": "", 
+    "9679": "", 
+    "10044": "",
   },
 }
 ```
