@@ -107,6 +107,7 @@
     "37953": "Rangiriri Paa", // double vowel instead of macron
     "8894": "Ōamaru Recreation Reserve", // local knowledge
     "26144": "Lake Te Whariki Toetoe", // local knowledge
+    "61647": "Auckland Isthmus", // match wikipedia
 
     "9482": "Tū-ngā-waka / Saint Johns Redoubt Historic Reserve", // add dual name
     "7989": "Awaroa / Godley Head Farm Park Reserve", // add dual name
