@@ -35,6 +35,7 @@
     "8028": "", // Hākarimata Scenic Reserve
     "9193": "", // Pōkākā Scenic Reserve
     "4312": "", // Ōtira Gorge
+    "61008;28758": "", // Māori Lakes / Ōtūwharekai
 
     // pā – historic reserve
     "7621": "",
@@ -108,6 +109,7 @@
     "8894": "Ōamaru Recreation Reserve", // local knowledge
     "26144": "Lake Te Whariki Toetoe", // local knowledge
     "61647": "Auckland Isthmus", // match wikipedia
+    "59573": "Waimarino National Park", // disputed name, match OSM consensus
 
     "9482": "Tū-ngā-waka / Saint Johns Redoubt Historic Reserve", // add dual name
     "7989": "Awaroa / Godley Head Farm Park Reserve", // add dual name
